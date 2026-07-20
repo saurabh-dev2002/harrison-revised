@@ -1,0 +1,1133 @@
+@extends('master.front')
+
+@section('title')
+Videos
+@endsection
+
+@section('meta')
+<meta name="keywords" content="">
+<meta name="description" content="">
+@endsection
+
+@section('content')
+<!-- Page Title-->
+@include('includes.title', ['banner' => '', 'title'=>'Videos', 'extra_class' => "video_sec"])
+
+<section class="" style="padding: 50px 0;  background-color: #ffc167; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>NEPAL EXHIBITION</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/QoBVHsuKfG_1k4s4SX4-SD.jpg"
+                        alt="" data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=fG_1k4s4SX4"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ON 23TH, 24TH, 25TH, 26TH FEBRUARY 2023</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/NVFQSle6tlUCKvc-SD.jpg"
+                        alt="" data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Sle6tlUCKvc"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">23RD FEBRUARY- WILL LAST TILL 26TH</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="" style="padding: 50px 0;  background-color: #f2ad9c; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>BRANDING &amp; PROMOTIONS</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/j4cizGv0yhjq8mM-HQ.jpg"
+                        alt="" data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=zGv0yhjq8mM"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">Harrison kindest soul Mr. Satish Kaushik Ji goes back generations may his
+                        souls rest in peace</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ZFd0harrison.jpg"
+                        alt="" data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=1l7C-kHl8y0"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">Bholaamovie | Har Ghar Ka Security Partner</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/zPci1-2.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=CZwvRQC89g8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON #VIKRAM VEDHA</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/KAsr2.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Qd_Dtjqjnvk"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON ISHQ 104</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/aCd63.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=eAEu55Wcmek"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ZEE LIVE INTERVIEW</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/OO7w4.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=170HKsxdHhE"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">MANTHAN MEET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/EFeW5.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Xl45CeQFY5g"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">MORTISE HANDLE SET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/v5WF6.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=8Gk8OP9BvtU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">PTC NEWS CHANNEL</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/KvlW7.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=UQHhBTw2NcU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON BRAND PRMOTION</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/Ca6D8.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=1KPiKWQepQw"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CO-BRANDING PAGALPANTI</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/sb2A9.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=6EvqJzy_p9A"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON (DAR NHI, FIKR NHI, HAI NA……. HARRISON)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="" style="padding: 50px 0;  background-color: #607d8b; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>COMPANY</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/zOZp10.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=CfBYos0Vh0A"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">29-10-2022 INTERVIEW</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ZzAR11.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=xxBwU3VDH20"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">A TRIBUTE TO SHRI ANIL MONGA (INTERVIEW)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/HFyg12.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=HKp7Eb6E2gA"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">EXCELLENCE ACHIEVEMENT AWARDS 2020</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/NtzF13.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=X7uJ1zlKIqQ"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">WELCOME TO SH. ANIL MONGA EXCELLENCE ACHIEVEMENT AWARDS OCT 2020</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/FtZ314.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=eAEu55Wcmek"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ZEE LIVE INTERVIEW 3 NOV 2019</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="" style="padding: 50px 0;  background-color: #53b7a5; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>PRODUCT INSTALLATION</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/aaXt17.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=mcl5aGHXzhg"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HOW TO OPARET TSA LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/BuVA18.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=fFI7h1MiAp8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">KAPAT SMART LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/dfSy19.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=GjJLuoz2U-8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ALEXA SLIDING DOOR</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/LD6J21.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=K29defb48iY"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">JIMMY PROOF VERTI BOLT</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/mu6V22.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=sD1fQyDhoQI"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">VELVE &#039;E&#039; DRAWER TANTEM &#039;E&#039; BOX</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ZC2323.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=tYYHtjhMlbQ"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">RM 600 DOOR CLOSER</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/8END24.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=SvInuX1x_RM"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">SHIELD TRI BOLT (0586)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/VrZl25.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=C6q40zFIZC4"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">DOOR HANDLE SET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/TmQq26.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Uoa8eIFv4nU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CX-3000 PAD LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="" style="padding: 50px 0;  background-color: #ffc168; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>ACHIEVEMENTS &amp; EVENTS</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/JYe827.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=YfZgzGQenTk"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">13-MAR-22</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/xCQ228.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=4xKSgRzRCfk"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">13-MAR-22</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ksya29.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=OrR7XzFIJMY"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">13-MAR-22</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/2Au930.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=DpMfjmtXXWA"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON LIVE STREM</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/vrCI31.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=CfBYos0Vh0A"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">29-10-2022 INTERVIEW</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/lU4c32.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=xxBwU3VDH20"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">A TRIBUTE TO SHRI ANIL MONGA (INTERVIEW)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/MLaO33.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=quBtrCfU-VY"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON LIVE STREM</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/rIv234.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Ud_yPvpSgcI"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON LIVE STREM</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/piqw35.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=EHv1kL3uAqc"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON LIVE STREM</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/qhbK36.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=HKp7Eb6E2gA"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">WELCOME TO SH. ANIL MONGA EXCELLENCE ACHIEVEMENT AWARDS. 2020</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/54Ly37.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=qjn3TzMLrEM"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">WELCOME TO SH. ANIL MONGA EXCELLENCE ACHIEVEMENT AWARDS. 2021</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/UaNi38.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=X7uJ1zlKIqQ"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">WELCOME TO SH. ANIL MONGA EXCELLENCE ACHIEVEMENT AWARDS. OCT 2020</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ggB239.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=v_3LJ3ijvwM"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CARPENTER&#039;S PATHSHALA AT FARIDABAD AND HARYANA</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/2VWm40.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=xY7EBEqUEwU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CARPENTER&#039;S PATHSHALA AT FARIDABAD AND HARYANA</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/tpwP41.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=RrfWmdCwiaU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">AWARD CEREMONY</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/N4WP42.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=PPtcGxprKL8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HARRISON WINNER OF TIMES BUSINESS AWARD 2019</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="" style="padding: 50px 0;  background-color: #187395; ">
+    <div class="container">
+        <div class="row">
+
+            <div class="video_title">
+                <h3>01 NEWLY LAUNCH PRODUCTS</h3>
+            </div>
+
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/tYeF43.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=-MK2O8ij1nQ"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CENTER SUTTER LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/ff0s44.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=y_EZ62uWA9M"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">LEGACY HANDLESET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/DSdl45.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=qFPlgLBnJ44"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">KAPAT LOCK GT-0573</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/fl9446.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=xO-IAeNXHD4"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ALEXA SLIDING LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/DyGi47.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=MJR0UWbO0Nw"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">DOOR HANDLE SET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/BqS448.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=9XORouLoaZ8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">XYLO TOWER BOLT ALUMINIUM</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/aHde49.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=-4zmg_v7SaU"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">KITCHEN PANTRY UNITS (NEW LAUNCHES)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/M1rK50.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=8pJRcFb_Gp4"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">2-BALL BEEARING BUTT HINGES</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/zoDB51.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=PfCQB5GDhIc"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">SOFT CLOSING BAALL BEARING SLIDE</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/lnG652.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=buydj-pt3iI"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">JUPITERS PAD LOCKS</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/l6Rc53.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=1ut4EkoAElI"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">FOOT OPERATER SANITIZER STAND</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/g45754.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=fh8hzmN8ke4"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">CENTER SUTTER LOCK</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/kZsQ55.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=laLGWHermTQ"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">HANDS FREE DOOR OPENER - 1554</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/Ujuw56.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=gYy-YMo-l-E"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">SAFE TOUCH KEYS</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/StXH57.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=0CaaskOmAms"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">DOOR STOPER-0764</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/77aC58.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=U8TbmHXOge8"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">MODULAR KITCHEN (DISK RACK / TANTEM BOX)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/vbVN59.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=4O7cx_c31fo"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">JUPITERS PAD LOCKS</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/OdKH60.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=PEPRE4NQ01k"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">ROLLES ROYCE DOOR HANDLE SET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/yw5C61.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=KtnjM0rjYsY"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">SINGHAM CENTER SHUTTER LOCKS</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/byyh62.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=Ksr7889_0kA"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">DOOR CLOSER RM 600</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/AabE63.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=vWbu79mzfII"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">TAB (DESIGE-81)</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+            <div class="col-12 col-xl-4 col-md-3 text-center fit-videos sm-margin-30px-bottom">
+                <!-- start youtube video -->
+                <div class="video-frame wow animate__fadeIn" data-wow-delay="0.1s"
+                    style="visibility: visible; animation-delay: 0.1s; animation-name: fadeIn;">
+                    <img src="https://www.harrisonlocks.com/assets/images/harrison/gallery/videos/nW7J64.jpg" alt=""
+                        data-no-retina="">
+                    <a href="https://www.youtube.com/watch?v=hNxkablnNi0"
+                        class="popup-youtube absolute-middle-center video-icon-box video-icon-large">
+                        <span class="video-icon bg-white box-shadow-extra-large">
+                            <i class="fa fa-play" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <span class="vi_title">KITCHEN BASKET</span>
+                </div>
+                <!-- end youtube video -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- end section -->
+
+@endsection

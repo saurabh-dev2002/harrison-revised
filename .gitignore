@@ -1,0 +1,59 @@
+# Node & dependencies
+/node_modules
+/npm-debug.log
+/yarn-error.log
+
+# Laravel specific
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+
+# Environment & debug
+.env
+.env.backup
+.env.example.live
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+/public/assets/images
+/public/assets/images-org
+/public/assets/resumes
+/public/assets/harrison
+/public/assets/--banners
+/public/assets/back
+# Ignore everything in public except needed assets
+/public/*
+!/public/assets/
+!/public/assets/front/
+!/public/assets/front/css/
+!/public/assets/front/css/styles.min.css
+!/public/assets/front/css/custom.min.css
+!/public/assets/front/css/responsive.css
+!/public/assets/front/css/rtl.css
+!/public/assets/front/js/
+!/public/assets/front/js/plugins.min.js
+!/public/assets/front/js/lazy.min.js
+!/public/assets/front/js/lazy.plugin.js
+!/public/assets/front/js/scripts.min.js
+!/public/assets/front/js/myscript.js
+!/public/assets/front/harrison/
+!/public/assets/front/harrison/css/
+!/public/assets/front/harrison/css/font-icons.min.css
+!/public/assets/front/harrison/css/theme-vendors.min.css
+!/public/assets/front/harrison/css/style.css
+!/public/assets/front/harrison/css/style.css?v=2
+!/public/assets/front/harrison/css/nice-select.css
+!/public/assets/front/harrison/css/responsive.css
+!/public/assets/front/harrison/js/
+!/public/assets/front/harrison/js/jquery.min.js
+!/public/assets/front/harrison/js/theme-vendors.min.js
+!/public/assets/front/harrison/js/main.js
+
+# Optional: allow Swiper CDN fallback (if ever downloaded locally)
+/public/assets/front/css/swiper-bundle.min.css
+
+# Do not ignore .gitignore itself
+!.gitignore
+/vendor_old
+/storage/framework/views
